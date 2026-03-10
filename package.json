@@ -1,0 +1,18 @@
+{
+  "name": "image-viewer-cluster",
+  "version": "1.0.0",
+  "description": "Node.js cluster image viewer",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "pm2": "pm2 start ecosystem.config.cjs",
+    "pm2:logs": "pm2 logs image-viewer",
+    "pm2:stop": "pm2 delete image-viewer"
+  },
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2"
+  }
+}
